@@ -943,7 +943,7 @@ dialog.modal::backdrop { background: rgba(18,18,20,.6); }
 
 /* ── Header breakpoints: full nav only when it fits on one line ── */
 .brand, .nav a, .header .btn { white-space: nowrap; }
-@media (max-width: 1180px) {
+@media (max-width: 1280px) {
   .nav, .header .lang { display: none; }
   .menu-btn { display: block; margin-left: 0; }
   .header .btn { display: inline-flex; margin-left: auto; }
