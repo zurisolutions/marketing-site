@@ -34,20 +34,20 @@
       <span>Zuri <b>Solutions</b></span>
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="comprendre.html">Le temps perdu</a>
-      <a href="implementer.html">Le récupérer</a>
+      <a href="comprendre.html">Audit</a>
+      <a href="implementer.html">Construction</a>
       <a href="formation.html">Formation IA</a>
       <a href="etudes-de-cas.html">Études de cas</a>
       <a href="index.html#why-zuri">Pourquoi Zuri</a>
     </nav>
     <div class="lang" aria-label="Langue"><a href="../index.html" lang="en" hreflang="en">EN</a><a href="index.html" aria-current="true" lang="fr">FR</a></div>
     <!-- booking: set CONFIG.bookingUrl in js/zuri.js; empty = contact form -->
-    <a class="btn btn-primary" href="#contact" data-dialog="contact-dialog">Réserver mon appel gratuit</a>
+    <a class="btn btn-primary" href="#contact" data-dialog="contact-dialog"><span class="cta-l">Réserver mon appel gratuit</span><span class="cta-s">Appel gratuit</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
   </div>
   <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
-    <a href="comprendre.html">Le temps perdu</a>
-    <a href="implementer.html">Le récupérer</a>
+    <a href="comprendre.html">Audit</a>
+    <a href="implementer.html">Construction</a>
     <a href="formation.html">Formation IA</a>
     <a href="etudes-de-cas.html">Études de cas</a>
     <a href="index.html#why-zuri">Pourquoi Zuri</a>
@@ -310,6 +310,23 @@
   </div>
 </section>
 
+<!-- 4b. PROOF: case study -->
+<section class="section proof" aria-labelledby="proof-title">
+  <div class="wrap proof-grid">
+    <div class="proof-text">
+      <span class="eyebrow">Étude de cas</span>
+      <h2 id="proof-title">De 14 entretiens à une plateforme sur mesure achetée par le client.</h2>
+      <p>Un groupe de pubs de 8 sites, avec plus de 20 outils sans lien entre eux. Nous avons audité, cartographié chaque processus, et nous construisons son hub des opérations et sa plateforme de fidélité.</p>
+      <ul class="proof-stats reveal"><li><b>14</b>entretiens d'audit</li><li><b>13</b>liens manquants trouvés</li><li><b>2</b>solutions construites</li></ul>
+      <a class="btn btn-primary" href="etude-de-cas-groupe-pubs.html">Lire l'étude de cas <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <a class="proof-shot reveal" href="etude-de-cas-groupe-pubs.html" tabindex="-1" aria-hidden="true">
+      <div class="px-bar"><i></i><i></i><i></i><span>ops-hub · demo</span></div>
+      <img src="../img/case-study/ceo.jpg" alt="" width="2120" height="1800" loading="lazy">
+    </a>
+  </div>
+</section>
+
 <!-- 5. METHOD -->
 <section class="section method" id="method" aria-labelledby="method-title">
   <div class="wrap">
@@ -317,81 +334,50 @@
       <span class="eyebrow">Notre méthode</span>
       <h2 id="method-title">D'une cartographie complète de vos processus à un outil qui tourne, étape par étape.</h2>
     </div>
-    <div class="seq">
-      <div class="seq-line" aria-hidden="true"><i></i></div>
-
-      <article class="seq-step">
-        <div class="seq-text">
-          <span class="seq-num" aria-hidden="true">01</span>
-          <span class="seq-kicker reveal">Étape 01 · Audit + cartographie complète des processus</span>
-          <h3 class="seq-title reveal" style="--d:.06s">Diagnostiquer.</h3>
-          <p class="seq-body reveal" style="--d:.1s">Nous auditons la façon dont le travail se fait, dans tous les services. Puis nous cartographions chaque processus, chaque outil et votre système d'information.</p>
-          <p class="seq-result reveal" style="--d:.16s">Une vision complète du fonctionnement réel de votre entreprise.</p>
-          <a class="seq-link reveal" style="--d:.2s" href="comprendre.html#sample-map">Voir un exemple de cartographie <span aria-hidden="true">→</span></a>
+    <ol class="m4">
+      <li class="reveal"><a class="m4-card" href="comprendre.html#sample-map">
+        <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>audit.exe</span></div>
+        <div class="m4-body">
+          <img class="pixel-img" src="../img/01-diagnostiquer.svg" alt="" width="72" height="72">
+          <span class="seq-kicker">Étape 01 · Audit + cartographie complète des processus</span>
+          <h3>Diagnostiquer.</h3>
+          <p>Nous auditons la façon dont le travail se fait, dans tous les services. Puis nous cartographions chaque processus, chaque outil et votre système d'information.</p>
+          <p class="m4-res">Une vision complète du fonctionnement réel de votre entreprise.</p>
+          <p class="m4-pay"><strong>Vous payez à partir d'ici</strong> Une fois la cartographie des processus livrée.</p>
         </div>
-        <div class="seq-visual reveal" style="--d:.08s">
-          <div class="px-card"><div class="px-win">
-            <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>audit.exe</span></div>
-            <div class="px-body"><img class="pixel-img" src="../img/01-diagnostiquer.svg" alt="" width="220" height="220"><span class="px-tag">Toutes les équipes</span></div>
-          </div></div>
+      </a></li>
+      <li class="reveal" style="--d:0.06s"><a class="m4-card m4-card--ink" href="implementer.html">
+        <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>priorites.xls</span></div>
+        <div class="m4-body">
+          <img class="pixel-img" src="../img/02-prioriser-clair.svg" alt="" width="72" height="72">
+          <span class="seq-kicker">Étape 02 · Quick wins d'abord</span>
+          <h3>Prioriser.</h3>
+          <p>Nous classons chaque opportunité par impact et par effort. Les gains rapides passent en premier.</p>
+          <p class="m4-res">Un plan d'action court et concret.</p>
         </div>
-      </article>
-
-      <div class="seq-pay reveal">
-        <div><strong>Vous payez à partir d'ici</strong><span>Une fois la cartographie des processus livrée.</span></div>
-      </div>
-
-      <article class="seq-step seq-step--rev">
-        <div class="seq-text">
-          <span class="seq-num" aria-hidden="true">02</span>
-          <span class="seq-kicker reveal">Étape 02 · Quick wins d'abord</span>
-          <h3 class="seq-title reveal" style="--d:.06s">Prioriser.</h3>
-          <p class="seq-body reveal" style="--d:.1s">Nous classons chaque opportunité par impact et par effort. Les gains rapides passent en premier.</p>
-          <p class="seq-result reveal" style="--d:.16s">Un plan d'action court et concret.</p>
-          <a class="seq-link reveal" style="--d:.2s" href="implementer.html">Voir comment nous construisons <span aria-hidden="true">→</span></a>
+      </a></li>
+      <li class="reveal" style="--d:0.12s"><a class="m4-card" href="implementer.html">
+        <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>build_v1</span></div>
+        <div class="m4-body">
+          <img class="pixel-img" src="../img/03-construire.svg" alt="" width="72" height="72">
+          <span class="seq-kicker">Étape 03 · 1er outil en service 8 jours après la cartographie</span>
+          <h3>Construire.</h3>
+          <p>Un outil qui fonctionne, branché sur vos logiciels, testé avec votre équipe.</p>
+          <p class="m4-res">Un outil qu'on utilise, pas un PowerPoint.</p>
         </div>
-        <div class="seq-visual reveal" style="--d:.08s">
-          <div class="px-card px-card--ink"><div class="px-win">
-            <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>priorites.xls</span></div>
-            <div class="px-body"><img class="pixel-img" src="../img/02-prioriser.svg" alt="" width="220" height="220"><span class="px-tag">Impact × effort</span></div>
-          </div></div>
+      </a></li>
+      <li class="reveal" style="--d:0.18s"><a class="m4-card m4-card--ink" href="implementer.html">
+        <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>support.log</span></div>
+        <div class="m4-body">
+          <img class="pixel-img" src="../img/04-accompagner-clair.svg" alt="" width="72" height="72">
+          <span class="seq-kicker">Étape 04 · Des gains qui s'accumulent</span>
+          <h3>Accompagner.</h3>
+          <p>Nous suivons le temps gagné, ajustons et étendons ce qui marche.</p>
+          <p class="m4-res">Des gains qui continuent de grandir.</p>
         </div>
-      </article>
-
-      <article class="seq-step">
-        <div class="seq-text">
-          <span class="seq-num" aria-hidden="true">03</span>
-          <span class="seq-kicker reveal">Étape 03 · 1er outil en service 8 jours après la cartographie</span>
-          <h3 class="seq-title reveal" style="--d:.06s">Construire.</h3>
-          <p class="seq-body reveal" style="--d:.1s">Un outil qui fonctionne, branché sur vos logiciels, testé avec votre équipe.</p>
-          <p class="seq-result reveal" style="--d:.16s">Un outil qu'on utilise, pas un PowerPoint.</p>
-          <a class="seq-link reveal" style="--d:.2s" href="implementer.html">Voir comment nous construisons <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="seq-visual reveal" style="--d:.08s">
-          <div class="px-card"><div class="px-win">
-            <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>build_v1</span></div>
-            <div class="px-body"><img class="pixel-img" src="../img/03-construire.svg" alt="" width="220" height="220"><span class="px-tag">Jour 8 · en ligne</span></div>
-          </div></div>
-        </div>
-      </article>
-
-      <article class="seq-step seq-step--rev">
-        <div class="seq-text">
-          <span class="seq-num" aria-hidden="true">04</span>
-          <span class="seq-kicker reveal">Étape 04 · Des gains qui s'accumulent</span>
-          <h3 class="seq-title reveal" style="--d:.06s">Accompagner.</h3>
-          <p class="seq-body reveal" style="--d:.1s">Nous suivons le temps gagné, ajustons et étendons ce qui marche.</p>
-          <p class="seq-result reveal" style="--d:.16s">Des gains qui continuent de grandir.</p>
-          <a class="seq-link reveal" style="--d:.2s" href="implementer.html">Voir comment nous construisons <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="seq-visual reveal" style="--d:.08s">
-          <div class="px-card px-card--ink"><div class="px-win">
-            <div class="px-bar" aria-hidden="true"><i></i><i></i><i></i><span>support.log</span></div>
-            <div class="px-body"><img class="pixel-img" src="../img/04-accompagner.svg" alt="" width="220" height="220"><span class="px-tag">Toujours là</span></div>
-          </div></div>
-        </div>
-      </article>
-    </div>
+      </a></li>
+    </ol>
+    <p class="m4-more reveal"><a class="seq-link" href="comprendre.html#sample-map">Voir un exemple de cartographie <span aria-hidden="true">→</span></a><a class="seq-link" href="implementer.html">Voir comment nous construisons <span aria-hidden="true">→</span></a></p>
 
     <div class="risk reveal">
       <p>Vous ne payez rien tant que vos processus et vos systèmes ne sont pas <b>entièrement cartographiés</b>. Vous voyez la valeur avant de dépenser un centime.</p>
@@ -463,7 +449,10 @@
     </a>
     <nav aria-label="Pied de page">
       <a href="mailto:contact@zurisolutions.dev">contact@zurisolutions.dev</a>
+      <a href="comprendre.html">Audit</a>
+      <a href="implementer.html">Construction</a>
       <a href="formation.html">Formation IA</a>
+      <a href="etudes-de-cas.html">Études de cas</a>
       <a href="mentions-legales.html">Mentions légales</a>
       <a href="cgu.html">CGU</a>
       <a href="confidentialite.html">Confidentialité &amp; cookies</a>
