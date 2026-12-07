@@ -151,6 +151,9 @@ p { margin: 0; }
    multiplied onto the page, so the scene blends into the hero grid */
 .hero-video { position: relative; align-self: stretch; display: flex; align-items: center; justify-content: center; margin-right: calc(var(--gutter) * -1); }
 .hero-crop { width: min(100%, 720px, calc(100svh - 300px)); }
+/* landing page: bigger hero video */
+.hero-stage--big { grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); }
+.hero-stage--big .hero-crop { width: min(100%, 820px, calc(100svh - 200px)); }
 .hero-crop video {
   width: 100%; height: auto; aspect-ratio: 1;
   image-rendering: pixelated; filter: contrast(1.1); mix-blend-mode: multiply;
@@ -471,6 +474,7 @@ dialog.modal::backdrop { background: rgba(18,18,20,.6); }
   .header .btn { display: none; }
   .hero-stage { grid-template-columns: 1fr; padding-top: 8px; }
   .hero-video { order: -1; margin: 0 auto; width: 100%; max-width: 460px; }
+  .hero-stage--big .hero-video { max-width: 560px; }
   .hero-crop { width: 100%; }
   .hero-text { padding-top: 0; }
   .problem-grid, .train { grid-template-columns: 1fr; }
