@@ -153,6 +153,38 @@
 .cs-lightbox img{display:block;width:100%;height:auto}
 @media (prefers-reduced-motion:reduce){.cs a.cs-step,.cs .cs-zoom img,.cs .cs-pbtn i{transition:none}.cs .cs-shot.cs-hit img{animation:none}}
 
+/* Hub screens viewer (tabs). Without JS the screens simply stack. */
+.cs .cs-viewer{margin-bottom:44px}
+.cs .cs-viewer.cs-on{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:28px;align-items:start}
+.cs .cs-vtabs{display:flex;flex-direction:column;gap:10px}
+.cs .cs-tab{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:12px;align-items:baseline;padding:13px 14px;background:var(--card);border:2px solid var(--line);font-weight:700;font-size:16px;line-height:1.25;transition:transform .12s ease,box-shadow .12s ease}
+.cs .cs-tab i{font:12px Silkscreen,monospace;font-style:normal;color:var(--pink)}
+.cs .cs-tab:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--line)}
+.cs .cs-tab:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.cs .cs-tab[aria-selected="true"]{background:var(--pink);color:#121214;box-shadow:5px 5px 0 var(--line)}
+.cs .cs-tab[aria-selected="true"] i{color:#121214}
+.cs .cs-viewer.cs-on .cs-shot{display:none;margin:0}
+.cs .cs-viewer.cs-on .cs-shot.cs-active{display:block}
+.cs .cs-viewer.cs-on .cs-zoom{aspect-ratio:16/10;overflow:hidden;border:3px solid var(--line);box-shadow:7px 7px 0 var(--line);background:#fff}
+.cs .cs-viewer.cs-on .cs-zoom img{border:0;box-shadow:none;height:100%;object-fit:cover;object-position:top left}
+.cs .cs-viewer.cs-on .cs-zoom:hover img{transform:none;box-shadow:none}
+.cs .cs-viewer.cs-on .cs-zoom::after{opacity:1}
+.cs .cs-viewer.cs-on .cs-shot.cs-hit .cs-zoom{border-color:var(--pink);box-shadow:10px 10px 0 var(--pink)}
+.cs .cs-viewer.cs-on .cs-shot.cs-hit img{animation:none}
+@media(max-width:900px){
+ .cs .cs-viewer.cs-on{grid-template-columns:1fr;gap:16px}
+ .cs .cs-vtabs{flex-direction:row;overflow-x:auto;padding:4px 4px 8px;margin:0 -4px;scroll-snap-type:x proximity}
+ .cs .cs-tab{flex:none;max-width:70vw;scroll-snap-align:start;font-size:15px;padding:10px 12px}
+ .cs .cs-nav{position:sticky;top:74px}
+ .cs .cs-nav .cs-wrap{flex-wrap:nowrap;overflow-x:auto;padding-block:6px}
+ .cs .cs-nav a{flex:none;white-space:nowrap}
+}
+@media(max-width:520px){
+ .cs .cs-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .cs .cs-stats .cs-box{padding:14px;box-shadow:4px 4px 0 var(--line)}
+ .cs .cs-stats p{font-size:14px}
+}
+
 /* ── Case studies index ── */
 .csi-head{padding:clamp(56px,8vw,112px) 0 clamp(32px,4vw,56px)}
 .csi-head h1{font-size:clamp(40px,6vw,76px);font-weight:700;letter-spacing:-.03em;max-width:14em}

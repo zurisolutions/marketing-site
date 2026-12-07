@@ -600,3 +600,32 @@
   // Reduced motion: keep videos on their poster
   if (reduce) document.querySelectorAll('video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
 })();
+
+// Navigation aids on every page: reading progress under the header + back to top
+(() => {
+  const header = document.querySelector('.header');
+  if (!header) return;
+  const fr = document.documentElement.lang === 'fr';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress'; bar.setAttribute('aria-hidden', 'true');
+  const fill = bar.appendChild(document.createElement('i'));
+  header.appendChild(bar);
+  const top = document.createElement('button');
+  top.type = 'button'; top.className = 'to-top';
+  top.innerHTML = '<span aria-hidden="true">↑</span> ' + (fr ? 'Haut' : 'Top');
+  top.setAttribute('aria-label', fr ? 'Revenir en haut de la page' : 'Back to top');
+  document.body.appendChild(top);
+  top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+  let busy = false;
+  const paint = () => {
+    busy = false;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    fill.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+    top.classList.toggle('on', window.scrollY > window.innerHeight * 1.5);
+  };
+  const on = () => { if (!busy) { busy = true; requestAnimationFrame(paint); } };
+  window.addEventListener('scroll', on, { passive: true });
+  window.addEventListener('resize', on);
+  paint();
+})();
